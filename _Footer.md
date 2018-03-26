@@ -1,6 +1,4 @@
 
-***
-
 README: https://github.com/Jashepp/require-worker/blob/master/README.md
 
 API: https://github.com/Jashepp/require-worker/blob/master/API.md
